@@ -1,0 +1,24 @@
+
+.sideBar
+.bakingList
+.contacts {
+    padding: 2;
+    display: flex;
+    flex: 1
+}
+
+
+.sideBar {
+    background-color: antiquewhite;
+    border: 10px brown;
+}
+
+.bakingList {
+    background-color: rgb(173, 175, 255);
+    border: 10px rgb(187, 138, 239);
+}
+
+.contacts {
+    background-color: rgb(86, 204, 77);
+    border: 10px rgb(164, 228, 140);
+}
